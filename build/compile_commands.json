@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/02_vulkanTutorial.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\02_vulkanTutorial.dir\\main.cpp.obj -c C:\\Users\\joonha\\Documents\\01_Personal\\02_vulkanTutorial\\main.cpp",
+  "file": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/main.cpp",
+  "output": "CMakeFiles/02_vulkanTutorial.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/02_vulkanTutorial.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\02_vulkanTutorial.dir\\src\\application.cpp.obj -c C:\\Users\\joonha\\Documents\\01_Personal\\02_vulkanTutorial\\src\\application.cpp",
+  "file": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/src/application.cpp",
+  "output": "CMakeFiles/02_vulkanTutorial.dir/src/application.cpp.obj"
+},
+{
+  "directory": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/02_vulkanTutorial.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\02_vulkanTutorial.dir\\src\\vkt_window.cpp.obj -c C:\\Users\\joonha\\Documents\\01_Personal\\02_vulkanTutorial\\src\\vkt_window.cpp",
+  "file": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/src/vkt_window.cpp",
+  "output": "CMakeFiles/02_vulkanTutorial.dir/src/vkt_window.cpp.obj"
+},
+{
+  "directory": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/02_vulkanTutorial.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\02_vulkanTutorial.dir\\src\\vkt_device.cpp.obj -c C:\\Users\\joonha\\Documents\\01_Personal\\02_vulkanTutorial\\src\\vkt_device.cpp",
+  "file": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/src/vkt_device.cpp",
+  "output": "CMakeFiles/02_vulkanTutorial.dir/src/vkt_device.cpp.obj"
+},
+{
+  "directory": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/02_vulkanTutorial.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\02_vulkanTutorial.dir\\src\\vkt_swap_chain.cpp.obj -c C:\\Users\\joonha\\Documents\\01_Personal\\02_vulkanTutorial\\src\\vkt_swap_chain.cpp",
+  "file": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/src/vkt_swap_chain.cpp",
+  "output": "CMakeFiles/02_vulkanTutorial.dir/src/vkt_swap_chain.cpp.obj"
+},
+{
+  "directory": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/02_vulkanTutorial.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\02_vulkanTutorial.dir\\src\\vkt_pipeline.cpp.obj -c C:\\Users\\joonha\\Documents\\01_Personal\\02_vulkanTutorial\\src\\vkt_pipeline.cpp",
+  "file": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/src/vkt_pipeline.cpp",
+  "output": "CMakeFiles/02_vulkanTutorial.dir/src/vkt_pipeline.cpp.obj"
+},
+{
+  "directory": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/02_vulkanTutorial.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\02_vulkanTutorial.dir\\src\\vkt_model.cpp.obj -c C:\\Users\\joonha\\Documents\\01_Personal\\02_vulkanTutorial\\src\\vkt_model.cpp",
+  "file": "C:/Users/joonha/Documents/01_Personal/02_vulkanTutorial/src/vkt_model.cpp",
+  "output": "CMakeFiles/02_vulkanTutorial.dir/src/vkt_model.cpp.obj"
+}
+]
